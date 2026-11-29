@@ -11,6 +11,14 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.17a
+- **New Features**:
+  - The game is shown in 2.5D: the camera leans back, and heroes, enemies, bosses and each level's stones, trees and buildings stand up off the ground
+  - Heroes and enemies turn to face where they go, drawn from every side: their faces walking towards you, their backs walking away, and the ways between
+  - Enemies are stopped by tombstones, buildings and other upright scenery, and are hidden behind them rather than drawn over them
+- **Bug Fixes**:
+  - The Magnet's crystals no longer open the level-up screen once for each level while they fly in: the levels wait until every crystal has landed, then come one after another
+
 ### Version 0.5.16a
 - **New Features**:
   - A boss or mini boss that walks out of view is shown at the edge of the screen by its face, with its health as a ring around it, like the treasure ghoul
