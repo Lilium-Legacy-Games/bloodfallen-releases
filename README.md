@@ -11,6 +11,10 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.18a
+- **New Features**:
+  - The game is back in 2D: the camera looks straight down again, and heroes and enemies face left and right as they did before 0.5.17a
+
 ### Version 0.5.17a
 - **New Features**:
   - The game is shown in 2.5D: the camera leans back, and heroes, enemies, bosses and each level's stones, trees and buildings stand up off the ground
