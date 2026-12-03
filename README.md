@@ -11,6 +11,14 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.19a
+- **New Features**:
+  - A fourth level, the Frostbound Abbey: a snowed mountain abbey with its own music, howling wind and creatures of the snow
+  - In the abbey the Frost Monk lobs an urn and the Yeti leaps, both onto a ring shown on the ground first, and the Rimewalker leaves rime behind it
+  - The abbey's bosses are the Snow Hag, the Icebound Knight and the Frostbound Warden, whose hail falls on rings
+  - Every level has a few particles drifting in the air and a glow around its flames
+  - Breakables wear a touch of their level's weather
+
 ### Version 0.5.18a
 - **New Features**:
   - The game is back in 2D: the camera looks straight down again, and heroes and enemies face left and right as they did before 0.5.17a
