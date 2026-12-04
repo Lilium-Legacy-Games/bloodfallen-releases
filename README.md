@@ -11,6 +11,17 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.20a
+- **New Features**:
+  - Catching the treasure ghoul shows a banner with the coins it dropped, and it bursts into more gold
+- **Bug Fixes**:
+  - The Magnet's crystals fly in faster and faster and all land within about a second and a half, so its level-up cards no longer keep you waiting
+  - The level on the XP bar goes up the moment the bar fills, instead of waiting for each level-up card to be picked
+  - XP earned while the Magnet's crystals fly in no longer makes its level-up cards wait longer
+  - The treasure ghoul's and a boss's marker no longer cover the level-up cards, and keep clear of the health bar, the kill count, the inventory, the coins and the throwables
+  - A boss or mini boss charging near the palisade stops at it instead of running out of the map
+  - Each level's drifting particles fall under the enemies and the heroes, and over the breakables and the scenery
+
 ### Version 0.5.19a
 - **New Features**:
   - A fourth level, the Frostbound Abbey: a snowed mountain abbey with its own music, howling wind and creatures of the snow
