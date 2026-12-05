@@ -11,6 +11,15 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.24a
+- **New Features**:
+  - Online, a loading screen shows from START until both players have the run loaded, and the run then starts for both at once
+  - The main menu's buttons are bigger again
+- **Bug Fixes**:
+  - Online, each player's hero has their own special, skin, starting weapon and upgrades from their own save: the special button now shows the special that goes off
+  - Online, enemies no longer appear right next to player 2: they come in from outside both players' screens
+  - Online, the game no longer stands still for a second or two as the run starts
+
 ### Version 0.5.23a
 - **New Features**:
   - A COPY button beside the lobby code, to paste it into a chat with your friend
