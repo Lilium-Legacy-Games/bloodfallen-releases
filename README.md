@@ -11,6 +11,15 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.23a
+- **New Features**:
+  - A COPY button beside the lobby code, to paste it into a chat with your friend
+  - OPTIONS on the main menu is now a gear in the top-left corner
+- **Bug Fixes**:
+  - Online, player 2 no longer falls further and further behind the host's run: enemies no longer freeze, and a level-up stops both players at once
+  - Online, player 2's clock counts every second instead of slowing down and skipping
+  - Online, each player sees their own health bar in red and their friend's in blue
+
 ### Version 0.5.22a
 - **New Features**:
   - Online co-op now works between players on different networks: the code is held by Epic Online Services, and the game connects through Epic's relay when the two can't reach each other directly
