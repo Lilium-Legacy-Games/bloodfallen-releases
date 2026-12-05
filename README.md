@@ -11,6 +11,20 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.21a
+- **New Features**:
+  - Online co-op: MULTIPLAYER on the main menu lets one player host a run and give a friend a six-letter code to join it
+  - In the online lobby each player picks and locks in their own hero, and the host picks the level and mode
+  - Online, each player has their own camera and can go anywhere, and a marker at the edge of the screen shows where the other player is and how much health they have
+  - Online, both players pick their level-up cards at the same time; whoever finishes first waits, and the other has 30 seconds before a card is picked for them
+  - Online, either player's pause stops the run for both, and the countdown back to the fight starts on both screens together
+  - Online, both players see a chest's rewards: a level, XP or healing is the team's, and each player gets their own throwable or reroll
+  - Online, each player gets a share of the team's coins and their own hero's Mastery XP
+  - A co-op hero who goes down is told they get back up at the next level-up, with how far the team's XP bar has to go
+- **Known Issues**:
+  - Online co-op only works with both players on the same network for now
+  - The paid revive isn't offered in an online run yet
+
 ### Version 0.5.20a
 - **New Features**:
   - Catching the treasure ghoul shows a banner with the coins it dropped, and it bursts into more gold
