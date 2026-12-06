@@ -11,6 +11,21 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.25a
+- **New Features**:
+  - Online, player 2 now sees the boss's health bar, the event and treasure ghoul banners, the Blood Moon's red sky and a stampede's warning arrows
+  - Online, in Waves mode player 2's screen shows the wave, its bar and its banners as the host's does
+  - Online, Rising Graves, stampedes and the Blood Moon's light come for either player at random, ring by ring and run by run
+  - Online on a phone, the player still picking a card sees how many seconds they have left, under a smaller LEVEL UP!
+- **Bug Fixes**:
+  - Online, player 2 no longer loses most of the enemies after a boss dies: a lost update is now noticed and the whole run is sent again
+  - Online, player 2's view moves more smoothly: enemies no longer jump, and less is sent for what is far from their screen
+  - Online, the host's throwable aiming circle no longer shows on player 2's screen, and player 2 sees their own Hex Flask circle
+  - Online, player 2's lightning, holy water and Hex Flask go by player 2's own screen and aim, and barrels and the treasure ghoul no longer vanish in front of them
+  - The Knight's Whirlwind icon has its sword in the middle of its arcs
+- **Known Issues**:
+  - Online, the smoother view for player 2 and the resending of the whole run were tested on one PC only, not yet between two machines
+
 ### Version 0.5.24a
 - **New Features**:
   - Online, a loading screen shows from START until both players have the run loaded, and the run then starts for both at once
