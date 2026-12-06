@@ -11,6 +11,18 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.27a
+- **New Features**:
+  - Online, each run's report says how the connection did, and why it closed if it dropped, so lag can be looked into
+- **Bug Fixes**:
+  - Online, player 2's screen no longer falls further behind the host's as a run goes on, and no longer freezes for seconds
+  - Online, player 2 is no longer told the host left while the host is still playing, when the connection was only slow
+  - Online, a lost packet no longer holds up player 2's screen: the next update carries everything it would have
+  - Online, a busy fight sends less than half what it did, so a phone or a slow connection keeps up
+  - Online, both machines no longer freeze for a moment as a run starts
+- **Known Issues**:
+  - Online, the new way the host's run reaches player 2 was tested on one PC only, not yet between two machines
+
 ### Version 0.5.26a
 - **New Features**:
   - Online, the boss and mini bosses arrive above either player at random
