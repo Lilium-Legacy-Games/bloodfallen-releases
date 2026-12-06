@@ -11,6 +11,19 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.26a
+- **New Features**:
+  - Online, the boss and mini bosses arrive above either player at random
+  - Online, player 2's own arrows and daggers leave from their hero as they see it, not from where it was a moment ago
+- **Bug Fixes**:
+  - Online, a boss's or elite's slam, beam, charge, tide and pools hurt both players standing in them, not only the one aimed at
+  - Online, when neither player has a card left a level-up only heals and the run goes on, instead of waiting for the other player
+  - Online on PC, the seconds left to pick sit under the cards, no longer covered by the wave bar
+  - Online, arrows and daggers no longer hang in the air on player 2's screen
+  - Online, both players are paid the same share of the run's coins: player 2's count missed the coins swept up at a win
+- **Known Issues**:
+  - Online, player 2's arrows starting from their hero and the cleanup of far-off things were tested on one PC only, not yet between two machines
+
 ### Version 0.5.25a
 - **New Features**:
   - Online, player 2 now sees the boss's health bar, the event and treasure ghoul banners, the Blood Moon's red sky and a stampede's warning arrows
