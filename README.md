@@ -11,6 +11,19 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.28a
+- **New Features**:
+  - Online, a hit on player 2 lands only if the enemy or bullet reached them on their own screen
+  - Online, coins and crystals near player 2 fly to them at once, without waiting for the host
+- **Bug Fixes**:
+  - Online, enemies and arrows on player 2's screen move smoothly instead of jumping, even late in a run with a big crowd
+  - Online, fast arrows no longer teleport on player 2's screen when an update is lost
+  - Online, the host's hero on player 2's screen moves in step with the enemies around it
+  - Online, the host sees player 2's hero where it really is, not a moment behind
+  - Online, enemies no longer pop in ahead of player 2 when they dash
+- **Known Issues**:
+  - Online, the smoother playback for player 2 was tested in the editor only, not yet between two machines
+
 ### Version 0.5.27a
 - **New Features**:
   - Online, each run's report says how the connection did, and why it closed if it dropped, so lag can be looked into
