@@ -11,6 +11,23 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.29a
+- **New Features**:
+  - Every level can be played on Easy, Normal or Hard: Easy makes enemies weaker and pays fewer coins, Hard makes them tougher and pays more, and the crowd is the same size on all three
+  - Winning a level on Normal or Hard in both Survival and Waves opens the next level and that level's Hard
+  - On PC, OPTIONS sets the window mode (windowed, borderless or fullscreen) and the resolution, kept between starts
+  - The game opens on the studio's card and a loading screen under the blood moon, instead of a black screen
+  - The main menu's background shows new gameplay from all four levels and all five heroes
+- **Bug Fixes**:
+  - Online, player 2 sees the Drowned Abbess's tide and beam with their rolling water and light, not as flat bands
+  - The main menu's tip no longer shows through windows opened over the menu
+  - A chest's reward names no longer run into the open chest
+  - UPDATE AVAILABLE fits its ribbon in every language
+  - Some Russian and Spanish texts on the new run screen no longer run out of their buttons
+  - The throwables no longer show between the end screen's buttons
+- **Known Issues**:
+  - Online, player 2's tide and beam were checked in the editor only, not yet between two machines
+
 ### Version 0.5.28a
 - **New Features**:
   - Online, a hit on player 2 lands only if the enemy or bullet reached them on their own screen
