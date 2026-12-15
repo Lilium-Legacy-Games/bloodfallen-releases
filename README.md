@@ -11,6 +11,10 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.30a
+- **Bug Fixes**:
+  - The game opens on the Unity and Lilium Legacy Games logos again, straight into the main menu; the new splash and loading screen from 0.5.29a are gone for now
+
 ### Version 0.5.29a
 - **New Features**:
   - Every level can be played on Easy, Normal or Hard: Easy makes enemies weaker and pays fewer coins, Hard makes them tougher and pays more, and the crowd is the same size on all three
