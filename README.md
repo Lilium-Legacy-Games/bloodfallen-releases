@@ -11,6 +11,18 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.31a
+- **New Features**:
+  - Online, player 2 sees the run sooner and more smoothly: the game sends 30 updates a second instead of 20
+  - Online, an enemy flashes the moment player 2's own arrow or dagger reaches it on their screen
+  - Online, each run's report says how long the host took to build each update, so a slow host can be spotted
+- **Bug Fixes**:
+  - Online, player 2 is no longer hurt by a slam, ground strike, tide, beam, charge, pool or puddle they had stepped out of on their screen
+  - Online, on a weak connection player 2's world no longer stops while sounds and damage numbers keep coming
+  - Online, enemies no longer shake slightly on player 2's screen
+- **Known Issues**:
+  - Online, this version's changes for player 2 were tested in the editor only, not yet between two machines
+
 ### Version 0.5.30a
 - **Bug Fixes**:
   - The game opens on the Unity and Lilium Legacy Games logos again, straight into the main menu; the new splash and loading screen from 0.5.29a are gone for now
