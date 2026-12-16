@@ -11,6 +11,27 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.32a
+- **New Features**:
+  - Bosses are tougher and never stand still: they have more health, walk faster, circle you between attacks and attack more often, drawing their attacks in a shuffled order
+  - Three new boss attacks: a leap onto a marked ring, a quake of rings bursting in a line, and a barrage of orb fans
+  - Mini bosses move faster, attack more often and use the new attacks too
+  - The Juggernaut, Shade and Blood Witch each have a quest before they can be bought: kills with their own weapon, taken with any hero. The quests are achievements, and the hero's card shows how far you are
+  - A run's end now comes in with an animation, and a victory or defeat sound
+  - After an online run the host can PLAY AGAIN or go back to the LOBBY together; either player can go to the main menu on their own
+  - FPS is now a choice in OPTIONS: your display's own refresh rate (the default), 30, 60 or 120
+  - Screen shake starts at 15%
+  - Tapping a locked HARD shows how to unlock it in the middle of the screen
+  - The first levels take more XP, and every level a little more
+  - Every way a run pays coins is halved, alone and online
+  - Online, each player now banks all the run's coins, and enemies have twice their health instead of 1.7 times
+- **Bug Fixes**:
+  - Online, player 2's dash button now works for their own hero
+  - Online, enemies no longer flash white on player 2's screen while the level-up cards are up
+  - On a phone, "PAUSED BY" is no longer cut off at the top of the screen
+- **Known Issues**:
+  - Online, this version's changes were tested in the editor only, not yet between two machines
+
 ### Version 0.5.31a
 - **New Features**:
   - Online, player 2 sees the run sooner and more smoothly: the game sends 30 updates a second instead of 20
