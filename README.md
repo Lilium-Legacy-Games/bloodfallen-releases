@@ -11,6 +11,14 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.34a
+- **New Features**:
+  - The hero quests are longer: 3,000 Warhammer kills open the Juggernaut, 6,000 Throwing Daggers kills the Shade and 9,000 Hex Flask kills the Blood Witch. Kills you already have still count
+  - FPS in OPTIONS is now 30, 60 or 120. Until you pick one it follows your screen: 60 on a 60 Hz screen, 120 on anything faster
+- **Bug Fixes**:
+  - On the ACHIEVEMENTS screen, a description that takes two lines no longer runs over its title
+  - OPTIONS no longer shows 60 FPS twice on a 60 Hz screen
+
 ### Version 0.5.33a
 - **New Features**:
   - Bloodfallen is now made by Codevival: the game opens on the Codevival logo, and updates come from Codevival's page
