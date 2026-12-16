@@ -11,6 +11,13 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.33a
+- **New Features**:
+  - Bloodfallen is now made by Codevival: the game opens on the Codevival logo, and updates come from Codevival's page
+  - On Windows and Linux, your coins, upgrades, mastery, settings and runs carry over from earlier versions on the first launch
+- **Known Issues**:
+  - On Android, this version installs as a new app beside the old one rather than updating it, and starts without the old one's progress. Uninstall the old Bloodfallen once you have this one
+
 ### Version 0.5.32a
 - **New Features**:
   - Bosses are tougher and never stand still: they have more health, walk faster, circle you between attacks and attack more often, drawing their attacks in a shuffled order
