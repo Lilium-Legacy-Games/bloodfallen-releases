@@ -6,8 +6,8 @@ Welcome to the Bloodfallen releases repository! Here, you'll find the bleeding e
 ## What Is Bloodfallen?
 Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your feedback is crucial to shaping the game's future.
 ## How To Get Involved
-- **Download**: Get the latest build from [Releases](https://github.com/Lilium-Legacy-Games/bloodfallen-releases/releases): `bloodfallen-<version>-windows.zip` for Windows, `bloodfallen-<version>-linux.tar.gz` for Linux, `bloodfallen-<version>-android.apk` for Android (open it on your phone to install). From 0.4.0a on, the Windows and Linux versions update themselves from the main menu; on Android the main menu tells you when a new version is out and DOWNLOAD opens its release page, and installing the new APK keeps your progress.
-- **Feedback**: Encounter a bug or have a suggestion? Post it in the [Issues](https://github.com/Lilium-Legacy-Games/bloodfallen-releases/issues) section or email us at [liliumlegacygames@gmail.com](mailto:liliumlegacygames@gmail.com).
+- **Download**: Get the latest build from [Releases](https://github.com/Codevival/bloodfallen-releases/releases): `bloodfallen-<version>-windows.zip` for Windows, `bloodfallen-<version>-linux.tar.gz` for Linux, `bloodfallen-<version>-android.apk` for Android (open it on your phone to install). From 0.4.0a on, the Windows and Linux versions update themselves from the main menu; on Android the main menu tells you when a new version is out and DOWNLOAD opens its release page, and installing the new APK keeps your progress (except 0.5.33a, which installs beside the old app as Codevival's: uninstall the old one once you have it).
+- **Feedback**: Encounter a bug or have a suggestion? Post it in the [Issues](https://github.com/Codevival/bloodfallen-releases/issues) section or email us at [contact@codevival.com](mailto:contact@codevival.com).
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
