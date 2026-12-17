@@ -11,6 +11,14 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.36a
+- **New Features**:
+  - Tapping something you can't use yet tells you why in a short note in the middle of the screen: a locked level, hero, difficulty or mastery weapon or special, a buy you don't have the coins for, a banish or reroll with none left, and a lobby choice that is the host's
+  - The note for a locked HARD is now text alone with an outline, stays for three seconds and rises less
+- **Bug Fixes**:
+  - HARD's padlock sits right after the word instead of in the button's corner
+  - On the MASTERY screen, the padlocks sit in the middle of the weapon and special icons they lock
+
 ### Version 0.5.35a
 - **New Features**:
   - Each level-up card has a BANISH button: up to 3 times a run, it takes that weapon or passive out of your offers for the rest of the run and deals a new card in its place
