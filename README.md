@@ -11,6 +11,17 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.35a
+- **New Features**:
+  - Each level-up card has a BANISH button: up to 3 times a run, it takes that weapon or passive out of your offers for the rest of the run and deals a new card in its place
+  - SKIP on the level-up screen takes no card and heals a quarter of your max health instead
+  - QUIT RUN in the pause menu asks before ending the run, and online it tells you what happens to your friend's run
+  - The pause menu has RESTART, which starts the same run afresh and keeps the coins you earned. Online, the host restarts it for both players
+  - A weapon's details in the pause menu show the damage it has done this run and what its next level brings
+  - COLLECTION in the main menu shows every evolution, with the pair that makes each one you have found, and a bestiary for each level with your kills of every enemy, mini boss and boss
+  - Heroes, skins and achievements you have not looked at yet carry a NEW tag, and PLAY, SHOP and ACHIEVEMENTS show a badge while any are waiting
+  - Your progress is kept in one save file, and your old progress moves into it the first time you start this version
+
 ### Version 0.5.34a
 - **New Features**:
   - The hero quests are longer: 3,000 Warhammer kills open the Juggernaut, 6,000 Throwing Daggers kills the Shade and 9,000 Hex Flask kills the Blood Witch. Kills you already have still count
